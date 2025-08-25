@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F98EE08-33C1-47FF-A9DB-10E72388AE17}|DataManagement\\DataManagement.csproj|c:\\users\\yuryv\\documents\\project\\kiddesports\\datamanagement\\databasebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F98EE08-33C1-47FF-A9DB-10E72388AE17}|DataManagement\\DataManagement.csproj|solutionrelative:datamanagement\\databasebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02BC656-F49D-44CD-A716-00631173BD67}|KiddEsports\\KiddEsports.csproj|c:\\users\\yuryv\\documents\\project\\kiddesports\\kiddesports\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E02BC656-F49D-44CD-A716-00631173BD67}|KiddEsports\\KiddEsports.csproj|solutionrelative:kiddesports\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F98EE08-33C1-47FF-A9DB-10E72388AE17}|DataManagement\\DataManagement.csproj|c:\\users\\yuryv\\documents\\project\\kiddesports\\datamanagement\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F98EE08-33C1-47FF-A9DB-10E72388AE17}|DataManagement\\DataManagement.csproj|solutionrelative:datamanagement\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02BC656-F49D-44CD-A716-00631173BD67}|KiddEsports\\KiddEsports.csproj|c:\\users\\yuryv\\documents\\project\\kiddesports\\kiddesports\\teamresultswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02BC656-F49D-44CD-A716-00631173BD67}|KiddEsports\\KiddEsports.csproj|solutionrelative:kiddesports\\teamresultswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02BC656-F49D-44CD-A716-00631173BD67}|KiddEsports\\KiddEsports.csproj|c:\\users\\yuryv\\documents\\project\\kiddesports\\kiddesports\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E02BC656-F49D-44CD-A716-00631173BD67}|KiddEsports\\KiddEsports.csproj|solutionrelative:kiddesports\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{34c7837f-3b3a-449c-bdf0-bdad86cbaf4a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeamResultsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\KiddEsports\\TeamResultsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KiddEsports\\TeamResultsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\KiddEsports\\TeamResultsWindow.xaml.cs",
+              "RelativeToolTip": "KiddEsports\\TeamResultsWindow.xaml.cs",
+              "ViewState": "AQIAAHUAAAAAAAAAAAAIwFoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-05T05:16:20.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\DataManagement\\DatabaseBuilder.cs",
+              "RelativeDocumentMoniker": "DataManagement\\DatabaseBuilder.cs",
+              "ToolTip": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\DataManagement\\DatabaseBuilder.cs",
+              "RelativeToolTip": "DataManagement\\DatabaseBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T15:04:20.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\KiddEsports\\App.config",
+              "RelativeDocumentMoniker": "KiddEsports\\App.config",
+              "ToolTip": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\KiddEsports\\App.config",
+              "RelativeToolTip": "KiddEsports\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-05-26T15:02:43.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\KiddEsports\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KiddEsports\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\KiddEsports\\MainWindow.xaml",
+              "RelativeToolTip": "KiddEsports\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-26T00:47:46.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\DataManagement\\DataAccess.cs",
+              "RelativeDocumentMoniker": "DataManagement\\DataAccess.cs",
+              "ToolTip": "C:\\Users\\yuryv\\Documents\\Project\\KiddEsports\\DataManagement\\DataAccess.cs",
+              "RelativeToolTip": "DataManagement\\DataAccess.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADYBAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T07:50:00.975Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

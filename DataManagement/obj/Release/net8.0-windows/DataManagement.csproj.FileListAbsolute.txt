@@ -1,0 +1,12 @@
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\bin\Release\net8.0-windows\DataManagement.deps.json
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\bin\Release\net8.0-windows\DataManagement.dll
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\bin\Release\net8.0-windows\DataManagement.pdb
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\DataManagement.csproj.AssemblyReference.cache
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\DataManagement.AssemblyInfoInputs.cache
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\DataManagement.AssemblyInfo.cs
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\DataManagement.csproj.CoreCompileInputs.cache
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\DataManagement.dll
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\refint\DataManagement.dll
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\DataManagement.pdb
+C:\Users\yuryv\Documents\Project\KiddEsports\DataManagement\obj\Release\net8.0-windows\ref\DataManagement.dll

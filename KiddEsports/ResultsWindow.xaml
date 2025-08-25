@@ -1,0 +1,59 @@
+﻿<UserControl x:Class="KiddEsports.ResultsWindow"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:KiddEsports"
+             mc:Ignorable="d" 
+            d:DesignHeight="480" d:DesignWidth="800">
+    <UserControl.Resources>
+        <!-- Style to set white text color -->
+        <Style TargetType="Label">
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+        <Style TargetType="RadioButton">
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+    </UserControl.Resources>
+    <UserControl.Background>
+        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+            <GradientStop Color="Black"/>
+            <GradientStop Color="White"/>
+            <GradientStop Color="#FF113244" Offset="0.698"/>
+            <GradientStop Color="#FFF8F8FA"/>
+            <GradientStop Color="#FFFAFAFB"/>
+            <GradientStop Color="#FF000102"/>
+            <GradientStop Color="#FF063D5A" Offset="0.975"/>
+            <GradientStop Color="#FF06265A"/>
+        </LinearGradientBrush>
+    </UserControl.Background>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="4*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <DataGrid x:Name="dgvResults" Margin="10" IsReadOnly="True" SelectionChanged="dgvResults_SelectionChanged"/>
+
+        <StackPanel Grid.Column="1" Margin="10">
+            <Label>Result Id:</Label>
+            <TextBox x:Name="txtId" IsReadOnly="True"/>
+            <Label>Team:</Label>
+            <ComboBox x:Name="cboTeam"/>
+            <Label>Opposition:</Label>
+            <ComboBox x:Name="cboOpposition"/>
+            <Label>Event:</Label>
+            <ComboBox x:Name="cboEvent"/>
+            <Label>Game:</Label>
+            <ComboBox x:Name="cboGame"/>
+            <Label>Result:</Label>
+            <ComboBox x:Name="cboResult"/>
+
+            <Button x:Name="btnClear" Margin="0,10" RenderTransformOrigin="0.51,0.817" Click="btnClear_Click">CLEAR FORM</Button>
+            <Button x:Name="btnSave" Margin="0,10" Click="btnSave_Click">SAVE</Button>
+            <Button x:Name="btnDelete" Margin="0,10" Background="Red" Foreground="White" Click="btnDelete_Click">DELETE</Button>
+            <Button x:Name="btnTeamResult" Background="DeepSkyBlue" Content="TEAM RESULT" Click="btnTeamResult_Click"/>
+
+        </StackPanel>
+    </Grid>
+</UserControl>
